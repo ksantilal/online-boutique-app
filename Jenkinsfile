@@ -1,5 +1,3 @@
-// dockerfile images
-
 pipeline {
 
     agent {
@@ -8,7 +6,7 @@ pipeline {
 
     environment {
 
-        DOCKER_NAMESPACE = 'kapil'
+        DOCKER_NAMESPACE = 'kapilbamania'
 
     }
 
