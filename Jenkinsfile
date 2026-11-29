@@ -1,3 +1,4 @@
+// Online Boutique Jenkins CI Pipeline
 pipeline {
 
     agent {
