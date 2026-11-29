@@ -6,7 +6,7 @@ pipeline {
 
     environment {
 
-        DOCKER_NAMESPACE = 'kapilbamania'
+        DOCKER_NAMESPACE = 'kapil'
 
     }
 
